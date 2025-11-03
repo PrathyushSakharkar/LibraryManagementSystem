@@ -1,0 +1,21 @@
+# Java
+*.class
+*.log
+
+# Build directories
+/build/
+/dist/
+/out/
+/target/
+/nbbuild/
+
+# IDE configs
+*.iml
+/.idea/
+/nbproject/private/
+/.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
